@@ -1,0 +1,58 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asynchronous Data Simulator</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<h1>Asynchronous data simulator</h1>
+
+<fieldset>
+  <legend>Settings</legend>
+  <label for="delay">Delay</label>
+  <select id="delay">
+    <option value="fast">Fast (100 ms)</option>
+    <option value="slow">Slow (1000 ms)</option>
+    <option value="random">Random (100 to 1000 ms)</option>
+  </select>
+  <label><input id="fail" type="checkbox"> Force fail</label>
+</fieldset>
+
+<p id="status" role="status" data-state="idle">Idle</p>
+
+<section>
+  <h2>Load and search</h2>
+  <button id="load" type="button">Load items</button>
+  <label for="search">Search items</label>
+  <input id="search" type="search">
+  <ul id="results"></ul>
+</section>
+
+<section>
+  <h2>Save</h2>
+  <form id="save-form">
+  <label for="new-item">New item</label>
+  <input id="new-item" type="text" required>
+  <button id="save" type="submit">Save item</button>
+  </form>
+</section>
+
+<section>
+  <h2>Timing</h2>
+  <button id="compare" type="button">Compare</button>
+  <p id="timing"></p>
+</section>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

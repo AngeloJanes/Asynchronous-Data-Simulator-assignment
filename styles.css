@@ -1,0 +1,13 @@
+body { font-family: sans-serif; max-width: 40rem; margin: 1rem auto; padding: 0 1rem; }
+
+label { display: block; margin-top: 0.75rem; }
+
+#status { padding: 0.5rem; border-left: 6px solid #666; background: #eee; }
+
+#status[data-state="loading"] { border-color: #0077ff; }
+
+#status[data-state="success"] { border-color: #00ff40; }
+
+#status[data-state="empty"] { border-color: #eeff00; }
+
+#status[data-state="error"] { border-color: #ff0000; }
